@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rate-limiter"
+version = "0.1.0"
+description = "Token bucket, sliding window and fixed window limiters with injectable clocks. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "S M Nazmuz Sakib" }]
+
+[project.scripts]
+rate-limiter = "rate_limiter.cli:main"
+
+[tool.setuptools]
+packages = ["rate_limiter"]
